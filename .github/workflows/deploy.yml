@@ -1,4 +1,4 @@
-name: Deploy VIBE Lab
+name: Deploy HuLab
 
 on:
   push:

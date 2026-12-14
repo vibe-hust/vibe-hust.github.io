@@ -1,4 +1,4 @@
-# VIBE Lab website
+# HuLab website
 
 This repository publishes [hulab.page](https://hulab.page/). The [unified
 website repository](https://github.com/dongzhuoyao/dongzhuoyao.github.io)
@@ -6,7 +6,7 @@ contains the Jekyll site in `lab/` and the shared sources for publications and
 news. Edit those sources there.
 
 GitHub Actions rebuilds the lab site from the unified repository's `main`
-branch daily. To publish immediately, run **Deploy VIBE Lab** from this
+branch daily. To publish immediately, run **Deploy HuLab** from this
 repository's Actions tab.
 
 ## Project sites
